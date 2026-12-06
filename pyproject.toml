@@ -1,0 +1,16 @@
+[project]
+name = "snip"
+version = "0.1.0"
+description = "A tiny URL shortener with a JSON API, built on the Python standard library."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+snip = "snip.server:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
