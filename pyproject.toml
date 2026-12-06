@@ -3,7 +3,7 @@ name = "snip"
 version = "0.1.0"
 description = "A tiny URL shortener with a JSON API, built on the Python standard library."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 
 [project.scripts]
